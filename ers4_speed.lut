@@ -1,0 +1,15 @@
+;Formula Hybrid X 2026
+;File generated on  23/11/2024   11:31:42 CET
+;Copyright & Proprietary Race Sim Studio
+0|0
+140|0.75
+200|0.95
+250|1.00
+280|1.00      ; hold full power here
+290|0.85      ; taper starts earlier
+300|0.65
+310|0.40
+320|0.25
+330|0.15
+340|0.05
+350|0.00

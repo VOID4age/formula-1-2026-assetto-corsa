@@ -70,4 +70,4 @@ migration values, and fuel target without coupling.
 
 - **Simulator:** Assetto Corsa with Content Manager + CSP
 - **Target mod:** RSS Formula Hybrid X 2026
-- **Language:** Lua 5.3 (CSP runtime)
+- **Language:** Lua 5.3 (CSP runtime) 
